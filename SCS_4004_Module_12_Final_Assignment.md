@@ -9,9 +9,39 @@ Student: Davi Torres
   - Provide recommendations.
   - No more than 3 pages (1500 words max, 12px font, single-spaced). Due in Week 12 (25%).
 
-## Final Paper
+## Final Paper - DevOps Maturity Assessment
 
+The assessed system is the "Student Profile System", which we deployed as part of SCS 4004's labs, treated as a small product organization. Across the lab modules, it took the app from a static HTML page to a PostgreSQL-backed service deployed with Ansible and Terraform, autoscaled on Kubernetes and monitored with Prometheus and Grafana. Each DevOps phase is rated on the four-step CMMI model from Week 1.
 
+I took into consideration five original criteria:
 
+- Tooling
+  - A fit-for-purpose tool is used for the phase.
+- Repeatability
+  - Steps are codified or documented, so anyone can rerun them with the same result.
+- Automation
+  - The phase runs unattended from one trigger (commit, merge, or single command).
+- Gates
+  - Automated checks and controls stop a defective change from moving on.
+- Feedback
+  - Measurements against a target drive automatic responses and improvement.
 
+Level, meaning, and criteria met.
+
+- Initial
+  - Knows that it is, but hasn't done any.
+    - None
+- Managed
+  - There is a level of Project Management achieved.
+    - 1-2
+- Defined
+   - More proactive than reactive.
+     - 3-4
+- Optimizing
+   - Stable and flexible, allowing agility and innovation.
+     - 5
+
+Each phase gets the highest level it demonstrated and appeared to have sustained, as if it was the process used by the DevOps team of the organization.
+
+### Phase-by-Phase Assessment
 
