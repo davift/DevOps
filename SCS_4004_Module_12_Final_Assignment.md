@@ -81,26 +81,7 @@ Each phase gets the highest level it demonstrated and appeared to have sustained
 - **Close the loop.** Route Alertmanager alerts to the team, instrument the app with Prometheus metrics and OpenTelemetry traces, set SLOs, and track MTTD, MTTI and DORA metrics to tune scaling and the process.
 - **Make planning visible.** Run a Kanban board (Backlog, To Do, In Progress, Blocked, Done, Retrospective) with user stories whose acceptance criteria become Behavior-Driven Development (BDD) tests.
 
+### Conclusion
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+The organization has the parts of a Level 3 practice, not yet the whole. Connecting them into one pipeline, with planning and alerting closing the loop, is the shortest path to Defined and the foundation for Optimizing.
 
