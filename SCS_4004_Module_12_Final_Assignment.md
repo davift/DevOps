@@ -66,7 +66,12 @@ Each phase gets the highest level it demonstrated and appeared to have sustained
 - **Resilience:** with no human action, Kubernetes replaced a killed pod and scaled out under load, then back in, as Grafana showed.
 - **Clear roles and safer secrets:** Terraform provisions (IaC), Ansible configures (CaC), and Ansible Vault took database credentials out of plain text.
 
+### Challenges
 
+- **Tool sprawl:** over twenty tools in eight modules, several overlapping (Nagios, Prometheus, Compose, Kubernetes, and more).
+- **Drift:** Docker was installed by hand a few times, and VM clocks needed manual correction, exactly what configuration management should prevent.
+- **Secret attack surface:** A key vault would be the next step in securing and standardizing secrets management.
+- **Culture:** planning, peer review, and retrospectives received the least attention.
 
 
 
