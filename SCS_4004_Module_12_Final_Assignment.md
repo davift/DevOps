@@ -58,6 +58,28 @@ Each phase gets the highest level it demonstrated and appeared to have sustained
 
 **Overall: 2.7** While the labs reflect a growth in organizational maturity and continuous improvement, as it stands, the maturity of this fictitious organization would be between 2 and 3. Deploy and Operate demonstrated Level 4, but the overall maturity is not there yet. 
 
+### Benefits
+
+- **Speed and repeatability:** a full environment is one Terraform command away, and as easily destroyed. Ansible also guaranteed configuration repeatability at machine speed.
+- **Fast feedback without hand-offs:** in Module 5 a pushed defect stopped the release automatically, and every build traced to its commit.
+- **Consistency:** containers ran the app identically on the workstation, in Jenkins, on the node and in Minikube.
+- **Resilience:** with no human action, Kubernetes replaced a killed pod and scaled out under load, then back in, as Grafana showed.
+- **Clear roles and safer secrets:** Terraform provisions (IaC), Ansible configures (CaC), and Ansible Vault took database credentials out of plain text.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
