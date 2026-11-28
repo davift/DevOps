@@ -51,8 +51,9 @@ Each phase gets the highest level it demonstrated and appeared to have sustained
 | **Code** | Multipass, VSCode, GitHub | 2 | Mostly conventional commits were used. No branch protection or pull request enforcement. The Jenkinsfile ran with no review, lint or CI checks preceding merges. |
 | **Build** | npm, Docker | 3 | `package.json` and a Dockerfile defined the build with no advanced integrated tests. If tools that evaluate code quality were used, they would flag that it was using an end-of-life version of Node. Or an AI reviewer tool could raise that the artifacts were never pushed to the registry. |
 | **Test** | Mocha & Chai, health checks | 3 | In the lab, unit test failed the pipeline on a deliberately invalid email. But there were no integration tests or load-test criteria, so defects would easily go undetected. 
-| **Release** | GitHub, Jenkins (Jenkinsfile) with webhook | 3 | A webhook-triggered, gated pipeline logged each build number and commit. Due to the simplicity of the lab, builds were not promoted through environments. Same for approvals or rollback plan. |
-
+| **Release** | GitHub, Jenkins + webhook | 3 | A webhook-triggered, gated pipeline logged each build number and commit. Due to the simplicity of the lab, builds were not promoted through environments. Same for approvals or rollback plan. |
+| **Deploy** | Ansible + Vault, Terraform, Docker Compose, GCP | 4 | Declarative automation created the node's network and volume, and all assets. It even waits for a healthy database. But it was manually triggered (not event-driven), and Terraform state was kept local (even for GCP). |
+| **Operate** | Kubernetes (Minikube, kubectl, metrics-server) | 4 | Replicas, CPU limits and readiness probes are declared. Then, a deleted pod was replaced automatically, and an HPA scaled out under load. But manifests sit outside source control, and the Secret holds plaintext credentials. |
 
 
 
