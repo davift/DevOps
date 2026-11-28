@@ -54,7 +54,9 @@ Each phase gets the highest level it demonstrated and appeared to have sustained
 | **Release** | GitHub, Jenkins + webhook | 3 | A webhook-triggered, gated pipeline logged each build number and commit. Due to the simplicity of the lab, builds were not promoted through environments. Same for approvals or rollback plan. |
 | **Deploy** | Ansible + Vault, Terraform, Docker Compose, GCP | 4 | Declarative automation created the node's network and volume, and all assets. It even waits for a healthy database. But it was manually triggered (not event-driven), and Terraform state was kept local (even for GCP). |
 | **Operate** | Kubernetes (Minikube, kubectl, metrics-server) | 4 | Replicas, CPU limits and readiness probes are declared. Then, a deleted pod was replaced automatically, and an HPA scaled out under load. But manifests sit outside source control, and the Secret holds plaintext credentials. |
+| **Monitor** | Helm, Prometheus, Grafana, Nagios, Kubernetes Dashboard | 2 | Metrics are scraped automatically and Grafana plots pods and CPU against the HPA target, but no alerts or thresholds were configured. |
 
+**Overall: 2.7** While the labs reflect a growth in organizational maturity and continuous improvement, as it stands, the maturity of this fictitious organization would be between 2 and 3. Deploy and Operate demonstrated Level 4, but the overall maturity is not there yet. 
 
 
 
