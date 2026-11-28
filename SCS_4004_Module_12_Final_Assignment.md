@@ -45,3 +45,24 @@ Each phase gets the highest level it demonstrated and appeared to have sustained
 
 ### Phase-by-Phase Assessment
 
+| Phase | Tools used in the labs | Level | Comments |
+|---|---|---|---|
+| **Plan** | Trello, Kanban (studied, not adopted) | 1 | Lab guides served as the backlog: no board, prioritization of stories, acceptance criteria, or retrospectives. |
+| **Code** | Multipass, VSCode, GitHub | 2 | Mostly conventional commits were used. No branch protection or pull request enforcement. The Jenkinsfile ran with no review, lint or CI checks preceding merges. |
+| **Build** | npm, Docker | 3 | `package.json` and a Dockerfile defined the build with no advanced integrated tests. If tools that evaluate code quality were used, they would flag that it was using an end-of-life version of Node. Or an AI reviewer tool could raise that the artifacts were never pushed to the registry. |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
