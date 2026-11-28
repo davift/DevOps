@@ -73,7 +73,13 @@ Each phase gets the highest level it demonstrated and appeared to have sustained
 - **Secret attack surface:** A key vault would be the next step in securing and standardizing secrets management.
 - **Culture:** planning, peer review, and retrospectives received the least attention.
 
+### Recommendations
 
+- **One pipeline, commit to cluster.** Add the Jenkinsfile to the PostgreSQL repository, build once, push to registry, tag images with the commit SHA, and deploy with a Helm chart. Apply branch protection, enforce peer review on PR on GitHub and gate releases on Jenkins.
+- **One secret store.** Use HashiCorp Vault for Ansible, Terraform and Kubernetes, delete plaintext copies, and replace GCP key files with short-lived credentials.
+- **Everything as code.** Commit the playbook, Terraform files, manifests (including the HPA) and Grafana dashboards. Keep Terraform state in a locked S3-compatible opbject storage bucket.
+- **Close the loop.** Route Alertmanager alerts to the team, instrument the app with Prometheus metrics and OpenTelemetry traces, set SLOs, and track MTTD, MTTI and DORA metrics to tune scaling and the process.
+- **Make planning visible.** Run a Kanban board (Backlog, To Do, In Progress, Blocked, Done, Retrospective) with user stories whose acceptance criteria become Behavior-Driven Development (BDD) tests.
 
 
 
