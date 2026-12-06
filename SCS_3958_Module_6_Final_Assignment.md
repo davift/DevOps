@@ -33,29 +33,28 @@ Student: Davi Torres
 
 I enjoy automation that removes repetitive work and makes delivery safer. This course showed me, through my Uber case study, that the biggest gains come from architecture and organization, not from single tools: Conway's Law, domain boundaries, and portable platforms. As an architect, I could shape those decisions instead of only implementing them.
 
-With this and the other courses in the DevOps program at UofT, I feel like I am working on the path to break through in the industry as a professional with a solid foundation and consistent career development in this field. And this course definitely motivated me to take this journey with a clear vision of what it looks like and what I have to watch for.
+With this and the other courses in the DevOps program at UofT, I feel I am building a solid foundation to advance in the industry and develop my career consistently in this field. This course also motivated me to take this journey with a clear vision of what it looks like and what I need to watch for.
 
 #### Key Skills for These Roles
 
 - Core: Linux, networking, Git, programming, cloud platforms, containers, and orchestration.
-  - I already have between 6 and 20 years of experience with the skills above.
+  - I have between 6 and 20 years of experience with these skills.
 - Delivery: CI/CD, Infrastructure as Code, and Configuration Management.
-  - I only have about 6 years of professional experience with these skills.
+  - I have about 6 years of professional experience with these skills.
 - Reliability: monitoring (logs, metrics, distributed tracing) and SLIs, SLOs, and SLAs.
-  - While familiar with them, I am certainly lagging in monitoring, and I feel the urge for improvement.
+  - While I am familiar with them, I am lagging in monitoring and feel a strong need to improve.
 - Architecture and people skills: system design, communication, and Agile processes.
-  - I have worked for 4 years immersed in Agile at my previous employer but have not seen any in the last two years in my current one. Reflecting, I realized it is time to move.
+  - I worked immersed in Agile for 4 years at my previous employer, but I have not practiced it in the past two years at my current one. Reflecting on this, I realized it is time to move on.
 
 #### Existing Experience
 
-As mentioned above, I have hands-on core experience with Linux and networking, Git and CI/CD pipelines, Terraform and Ansible, and cloud, containers, and Kubernetes. But even though I have been called a DevOps Engineer for the last 6 years, what may be the way for me to develop my career seems to be working in a mature organization where I can practices and polish my DevOps skills and concepts.
+As mentioned above, I have hands-on experience with Linux and networking, Git and CI/CD pipelines, Terraform and Ansible, and cloud, containers, and Kubernetes. However, even though I have held the title of DevOps Engineer for the last 6 years, the best way to develop my career seems to be working in a mature organization where I can practice and polish my DevOps skills and concepts.
 
 #### Skills to Strengthen / Learning Plan
 
 - Monitoring and reliability: observability tools, distributed tracing, and defining SLIs and SLOs.
   - I will study Google's free *Site Reliability Engineering* book and build a home lab with Prometheus, Grafana, and OpenTelemetry, defining SLOs for a sample service.
 - Agile and collaboration: working in mature, cross-functional teams again.
-  - I will attend conferences and local meetups, and try to network with engineers at mature DevOps organizations to guide my next job move.
+  - I will attend conferences and local meetups and network with engineers at mature DevOps organizations to guide my next job move.
 - Architecture: system design and multicloud trade-offs.
   - I will earn the Google Professional Cloud Architect certification, read *Team Topologies*, and ask a senior architect for mentorship.
-
