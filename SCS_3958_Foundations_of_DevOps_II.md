@@ -269,7 +269,63 @@ Notes:
   - No more than 3 pages (maximum 1,500 words, single-spaced, in 12pt font).
 
 Notes:
-- .
-
-
+- Azure
+  - Azure DevOps
+    - Planning: Agile tools to plan and track work, defects, and issues with Kanban/Scrum (Azure Board).
+    - Develop: Repo and Version Control Systems to support development.
+    - Integration/Build: Pipeline and Build for CI/CD workflows.
+    - Package: Artifact repository for images.
+    - Testing: Test Plans can be integrated into the pipelines.
+    - Release: Deploy via CI/CD workflows.
+    - Configure/Operate: Infrastructure provisioning, maintenance, and configuration.
+    - Monitor: Monitoring, Reporting, and self-healing applications.
+- AWS
+  - Best Practices
+    - Effectively provisioning and managing infrastructure.
+    - Gauge infrastructure performance regularly.
+    - Easily deploy applications from code.
+    - Build and deliver products with high reliability in the design.
+    - Automate software deployments.
+    - Monitor applications continuously.
+  - CI/CD
+    - CodePipeline
+    - CodeBuild
+    - CodeDeploy
+    - CodeStar
+  - Microservices
+    - ECS for containerized apps.
+    - Lambda for serverless.
+  - IaC
+    - CloudFormation
+    - OpsWorks (Chef)
+    - System Manager
+    - Config (Policy as Code)
+  - Monitoring and Logging
+    - CloudWatch (cloud and network)
+    - CloudTrail (activity and API)
+    - X-Ray (tracing)
+  - PaaS
+    - Elastic Beanstalk
+  - Version Control
+    - CodeCommit
+- GCP
+  - Always First: Agile tools.
+  - Fully Managed Services: Takes away the operational infrastructure.
+  - Built for Scale: PaaS
+  - Programmable: API and CLI first.
+  - Automation: For tasks or processes such as pipelines.
+  - Secure: Tracks user access through services.
+  - Services
+    - Release Workflow: GC Platform
+    - Build and Test: GC Code and CodeBuild
+    - Deployment Automation: CodeDeploy
+    - Unified CI/CD: CI/CD Projects, Continuous Delivery,  and CodeStar
+    - Microservices and Serverless: App Engine Flexible Environment
+    - IaC and CaC with CloudFormation:
+      - Configuration Management.
+      - Policy as Code.
+      - Run and Manage Web Apps.
+      - Private Git Hosting.
+      - CodeBuild.
+      - CodeDeploy.
 
