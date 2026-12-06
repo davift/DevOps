@@ -360,4 +360,65 @@ Notes:
   - No more than 4 pages (maximum 2,000 words, single-spaced, in 12pt font). A grading rubric is provided in Quercus.
 
 Notes:
-- 
+- DevOps
+  - DevOps is the joining of development and operations processes.
+  - DevOps Engineers facilitate communication and enable continuous integration and pipelines for delivering code into services.
+  - It centers around automation to deliver software to the user, meeting the company's goals.
+  - Skills:
+    - Communication
+    - Processes (Agile)
+    - Tools (CI/CD, IaC, CM)
+    - Monitoring (Logging, Metrics, Distributed Tracing
+    - Service Level Indicators (SLIs)
+    - Service Level Objectives (SLOs)
+    - Service Level Agreements (SLAs)
+  - Core Skills
+    - Linux
+    - Programming
+    - Git
+    - Networking
+    - Cloud Platforms
+    - Containers
+    - Orchestrations
+- SRE
+  - SRE's main function is to ensure that software, hardware, and firmware perform satisfactorily.
+  - SRE Engineers emphasize the reliability factor in the product management lifecycle, system architecture, and core infrastructure.
+  - Some key practices:
+    - Support services before they are live using frameworks, platforms, system design, reviews, and capacity planning.
+    - Engaging from inception and design stage to deployment, operations, and refinement.
+    - Maintenance of services when they are live by monitoring availability, latency, and overall health.
+    - Practicing incident response, scaling systems via automation, and evolving systems by pushing the necessary changes to improve them.
+- Cloud Engineer
+  - Cloud Engineers create remote networks that can compute, store, share, and communicate data.
+  - Their responsibilities are to identify cloud solutions and develop monitoring for the cloud.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
