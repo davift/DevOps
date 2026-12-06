@@ -50,3 +50,12 @@ With this and the other courses in the DevOps program at UofT, I feel like I am 
 
 As mentioned above, I have hands-on core experience with Linux and networking, Git and CI/CD pipelines, Terraform and Ansible, and cloud, containers, and Kubernetes. But even though I have been called a DevOps Engineer for the last 6 years, what may be the way for me to develop my career seems to be working in a mature organization where I can practices and polish my DevOps skills and concepts.
 
+#### Skills to Strengthen / Learning Plan
+
+- Monitoring and reliability: observability tools, distributed tracing, and defining SLIs and SLOs.
+  - I will study Google's free *Site Reliability Engineering* book and build a home lab with Prometheus, Grafana, and OpenTelemetry, defining SLOs for a sample service.
+- Agile and collaboration: working in mature, cross-functional teams again.
+  - I will attend conferences and local meetups, and try to network with engineers at mature DevOps organizations to guide my next job move.
+- Architecture: system design and multicloud trade-offs.
+  - I will earn the Google Professional Cloud Architect certification, read *Team Topologies*, and ask a senior architect for mentorship.
+
