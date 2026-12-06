@@ -22,8 +22,31 @@ Student: Davi Torres
 
 ## Final Paper
 
-### 
+### My DevOps Career Roadmap and Learning Plan
 
+#### Target Roles
 
+- **Short term (1–2 years): DevOps Engineer.** I already work in DevOps, so my goal is to grow into a stronger, more senior DevOps Engineer who owns pipelines and platforms end to end.
+- **Long term (2–5 years): DevOps / Platform Architect.** I want to design the internal platforms, standards, and cloud architecture that many teams build on.
 
+#### Motivations
+
+I enjoy automation that removes repetitive work and makes delivery safer. This course showed me, through my Uber case study, that the biggest gains come from architecture and organization, not from single tools: Conway's Law, domain boundaries, and portable platforms. As an architect, I could shape those decisions instead of only implementing them.
+
+With this and the other courses in the DevOps program at UofT, I feel like I am working on the path to break through in the industry as a professional with a solid foundation and consistent career development in this field. And this course definitely motivated me to take this journey with a clear vision of what it looks like and what I have to watch for.
+
+#### Key Skills for These Roles
+
+- Core: Linux, networking, Git, programming, cloud platforms, containers, and orchestration.
+  - I already have between 6 and 20 years of experience with the skills above.
+- Delivery: CI/CD, Infrastructure as Code, and Configuration Management.
+  - I only have about 6 years of professional experience with these skills.
+- Reliability: monitoring (logs, metrics, distributed tracing) and SLIs, SLOs, and SLAs.
+  - While familiar with them, I am certainly lagging in monitoring, and I feel the urge for improvement.
+- Architecture and people skills: system design, communication, and Agile processes.
+  - I have worked for 4 years immersed in Agile at my previous employer but have not seen any in the last two years in my current one. Reflecting, I realized it is time to move.
+
+#### Existing Experience
+
+As mentioned above, I have hands-on core experience with Linux and networking, Git and CI/CD pipelines, Terraform and Ansible, and cloud, containers, and Kubernetes. But even though I have been called a DevOps Engineer for the last 6 years, what may be the way for me to develop my career seems to be working in a mature organization where I can practices and polish my DevOps skills and concepts.
 
