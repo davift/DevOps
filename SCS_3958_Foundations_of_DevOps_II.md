@@ -253,31 +253,23 @@ Notes:
 ## Week 5
 
 - Topics:
-  - .
+  - DevOps Cloud Providers and Solutions
+  - Microsoft Azure DevOps Services
+  - Amazon AWS DevOps Services
+  - Google GCP DevOps Services
 
 - Required Reading:
-  - []()
+  - [Microsoft Azure DevOps Services](https://azure.microsoft.com/en-us/services/devops)
+  - [Amazon AWS DevOps Services](https://aws.amazon.com/devops/what-is-devops)
+  - [Google GCP DevOps Services](https://cloud.google.com/devops)
 
 - Weekly Assignment 5:
-  - .
+  - Assess Uber from a current IT requirements perspective and describe which cloud service you recommend for your organization.
+  - Support your answer with pros and cons, or benefits that the cloud service will provide.
+  - No more than 3 pages (maximum 1,500 words, single-spaced, in 12pt font).
 
 Notes:
 - .
 
 
----
-
-## Week 6
-
-- .
-  - Topics:
-
-- Required Reading:
-  - []()
-
-- Weekly Assignment 6:
-  - .
-
-Notes:
-- .
 
